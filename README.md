@@ -40,6 +40,9 @@ Full translation workflows and locale adaptations for Odoo deployments.
 **AI Integration**
 Development of AI-powered features and integrations within the Odoo ecosystem.
 
+**OCA Contributions**
+Direct involvement with the Odoo Community Association, including reviewing community pull requests, opening issues, and submitting code contributions.
+
 ---
 
 ## Stack
